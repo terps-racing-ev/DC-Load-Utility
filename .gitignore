@@ -1,0 +1,25 @@
+# IDE metadata
+.idea/
+
+# CMake build output
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local shortcuts and operating-system files
+*.lnk
+.DS_Store
+Thumbs.db
+
+# Generated logs and test data
+*.log
+*.csv
+
